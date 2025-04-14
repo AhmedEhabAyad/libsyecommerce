@@ -1,0 +1,62 @@
+main {
+  display: grid;
+  grid-template-columns: 12% 88%;
+  margin: 10px;
+}
+aside {
+  border-right: 1px black solid;
+  padding-right: 15px;
+}
+aside h3 {
+  text-align: center;
+  overflow-wrap: break-word;
+}
+aside ul {
+  list-style-type: square;
+}
+aside ul a {
+  text-decoration: none;
+  color: rgb(100, 100, 100);
+  overflow-wrap: break-word;
+}
+.products {
+  margin: 0 15px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px,1fr));
+  gap: 5px;
+  justify-content: center;
+}
+.box {
+  background-color: #eee;
+  padding: 5px;
+  cursor: pointer;
+  text-decoration: none;
+  color: black;
+}
+.box:hover {
+  transform: scale(1.03);
+  -webkit-transform: scale(1.03);
+  -moz-transform: scale(1.03);
+  -ms-transform: scale(1.03);
+  -o-transform: scale(1.03);
+}
+.box img {
+  width: 205px;
+  height: 205px;
+  text-align: center;
+}
+.box h3 {
+  margin: 0;
+  overflow-wrap: break-word;
+}
+.box p {
+  margin: 0;
+}
+.box .price {
+  display: flex;
+  gap: 5px;
+  justify-content: right;
+}
+.description {
+  overflow-wrap: break-word;
+}

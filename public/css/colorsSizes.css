@@ -1,0 +1,50 @@
+body {
+  background-color: #eee;
+}
+.colorsSizesDiv {
+  padding-top: 15px;
+}
+.colorsSizesDiv form {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  width: fit-content;
+  gap: 15px;
+}
+.colorsSizesDiv .size {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+.colorsSizesDiv form input:not([type="submit"]) {
+  background-color: white;
+  border: none;
+  outline: none;
+  padding: 5px 10px;
+}
+.colorsSizesDiv form input[type="checkbox"] {
+  border: none;
+}
+.links {
+  display: flex;
+  justify-content: space-between;
+}
+.links * {
+  padding: 5px 7px;
+  background-color: blue;
+  color: white;
+}
+.links input {
+  cursor: pointer;
+  border: none;
+  margin-right: 10px;
+}
+.links a {
+  text-decoration: none;
+}
+.quantity {
+  display: none;
+}
+select {
+  outline: none;
+}

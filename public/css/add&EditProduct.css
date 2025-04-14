@@ -1,0 +1,95 @@
+body {
+  background-color: #eee;
+}
+.addProduct,
+.editProduct {
+  height: 100vh;
+}
+.addProduct form,
+.editProduct form {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 0 10px;
+  gap: 10px;
+}
+.addProduct form input,
+.editProduct form input {
+  border: none;
+  outline: none;
+  padding: 10px 15px;
+}
+.addProduct form input[type="submit"],
+.editProduct form input[type="submit"] {
+  cursor: pointer;
+  background-color: black;
+  color: white;
+}
+.inputImg {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.inputImg .addImg {
+  background-color: blue;
+  color: white;
+  border: none;
+  cursor: pointer;
+  max-width: 50px;
+  padding: 5px 0;
+}
+.images {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.addProduct form [type="file"],
+.editProduct form [type="file"] {
+  display: none;
+}
+.addProduct form .images label,
+.editProduct form .images label {
+  background-color: white;
+  padding: 5px 7px;
+  cursor: pointer;
+  color: rgb(0, 0, 238);
+  text-align: center;
+}
+.addProduct form .imageP,
+.editProduct form .imageP {
+  margin: 0;
+}
+.addProduct form .imgView,
+.editProduct form .imgView {
+  width: 100px;
+  height: 100px;
+}
+.addProduct form .previewPhoto,
+.editProduct form .previewPhoto {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  justify-content: flex-start;
+}
+.images .previewPhoto button {
+  border: none;
+  background-color: red;
+  color: white;
+  padding: 5px 0;
+  cursor: pointer;
+}
+.addProduct form label span,
+.addProduct form .imageP span,
+.editProduct form label span,
+.editProduct form .imageP span {
+  color: red;
+}
+.colorsize {
+  text-decoration: none;
+  color: white;
+  padding: 5px 10px;
+  background-color: blue;
+  width: fit-content;
+}
+

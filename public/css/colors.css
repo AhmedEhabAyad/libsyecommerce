@@ -1,0 +1,48 @@
+.colors {
+  padding: 20px;
+}
+.colors form.add {
+  background-color: #eee;
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+  gap: 15px;
+  width: fit-content;
+  margin-bottom: 15px;
+}
+.colors form.add input[type="submit"] {
+  background-color: blue;
+  color: white;
+  border: none;
+  padding: 5px 0;
+  cursor: pointer;
+}
+.colors form.add input[type="color"] {
+  background: conic-gradient(        red, orange, yellow, green, cyan, blue, violet, red    );
+  width: 0;
+  height: 0;
+  padding: 20px;
+  cursor: pointer;
+  border-radius: 50%;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -ms-border-radius: 50%;
+  -o-border-radius: 50%;
+  border: none;
+}
+.box {
+  display: flex;
+  gap: 5px;
+  padding-bottom: 5px;
+}
+.box > div {
+  width: 100px;
+  height: 20px;
+}
+.box [type="submit"] {
+  background-color: rgb(199, 0, 0);
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 3px 10px;
+}

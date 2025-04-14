@@ -1,0 +1,181 @@
+.categories {
+    overflow-x: auto;
+    white-space: nowrap;
+}
+.categories header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 10px;
+}
+.categories header button.add {
+    background-color: black;
+    color: white;
+    border: 0;
+    cursor: pointer;
+    padding: 10px 15px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    border-radius: 15px;
+    -webkit-border-radius: 15px;
+    -moz-border-radius: 15px;
+    -ms-border-radius: 15px;
+    -o-border-radius: 15px;
+}
+.categories header button.add span {
+    font-weight: 900;
+    font-size: 20px;
+}
+.categories .content {
+    margin: 0 10px;
+    display: grid;
+    gap: 7px;
+}
+.categories .content .category,
+.categories .content .categoryHead {
+    display: grid;
+    grid-template-columns: 33% 120px 136px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 15px;
+    gap: 10px;
+}
+.categories .content .categoryHead {
+    background-color: rgb(255, 82, 20);
+    color: white;
+}
+.categories .content .category {
+    background-color: #eee;
+}
+.categories .content .category img {
+    width: 100px;
+    height: 100px;
+    margin: 7px;
+}
+.categories .content .category .buttons > button,
+.categories .content .category .buttons > a {
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 10px 15px;
+}
+.categories .content .category .delete {
+    background-color: red;
+}
+.categories .content .category .edit {
+    background-color: black;
+    text-decoration: none;
+}
+.addCategory {
+    display: none;
+    position: absolute;
+    background-color: #eee;
+    box-shadow: 0px 0px 20px 0px #464646;
+    padding: 20px;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    -webkit-transform: translate(-50%,-50%);
+    -moz-transform: translate(-50%,-50%);
+    -ms-transform: translate(-50%,-50%);
+    -o-transform: translate(-50%,-50%);
+}
+.addCategory form {
+    display: flex;
+    flex-direction: column;
+    min-width: 300px;
+}
+.addCategory form label {
+    padding: 10px 0 5px;
+}
+.addCategory form input,
+.addCategory form select {
+    padding: 10px 15px;
+    border: none;
+    outline: none;
+}
+.addCategory form input[type="file"] {
+    display: none;
+}
+.addCategory form p {
+    margin: none;
+}
+.addCategory form img {
+    display: none;
+    margin-top: 5px;
+    max-width: 200px;
+    max-height: 200px;
+}
+.addCategory form label[for="image"] {
+    padding: 10px 15px;
+    background-color: #ffffff;
+    text-align: center;
+    color: rgb(0, 0, 238);
+    cursor: pointer;
+}
+.addCategory form select .main {
+    font-weight: 800;
+}
+.addCategory form .save {
+    cursor: pointer;
+    background-color: black;
+    color: white;
+    margin-top: 10px;
+}
+.categories .active {
+    display: block !important;
+}
+.categories .close {
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    background-color: red;
+    color: white;
+    padding: 5px;
+    border: none;
+    cursor: pointer;
+}
+.categories .content .deleteForm {
+    display: none;
+    position: absolute;
+    background-color: #eee;
+    box-shadow: 0px 0px 20px 0px #464646;
+    padding: 20px;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    -webkit-transform: translate(-50%,-50%);
+    -moz-transform: translate(-50%,-50%);
+    -ms-transform: translate(-50%,-50%);
+    -o-transform: translate(-50%,-50%);
+}
+.categories .content .deleterForm form {
+    margin-top: 20px;
+}
+.categories .deleteForm [type="submit"],
+.categories .deleteForm .cancel {
+    color: white;
+    cursor: pointer;
+    border: none;
+    padding: 5px 10px;
+}
+.categories .deleteForm [type="submit"] {
+    background-color: black;
+}
+.categories .deleteForm .cancel {
+    background-color: red;
+}
+.categories .deleteForm p {
+    margin: 0 0 16px;
+}
+.categories .deleteForm p span {
+    font-weight: bold;
+}
+.error {
+    color: red;
+    font-weight: bold;
+}
+.categories h3 {
+    overflow-wrap: break-word;
+}

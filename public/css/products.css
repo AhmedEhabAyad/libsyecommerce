@@ -1,0 +1,103 @@
+.products {
+  overflow-x: auto;
+  white-space: nowrap;
+}
+.products .content .productsHead,
+.products .content .box {
+  display: grid;
+  justify-content: space-evenly;
+  grid-template-columns: 12% 12% 20% 16% 7% 14% 14%;
+  min-width: 600px;
+  padding: 10px 15px;
+  gap: 10px;
+  background-color: #eee;
+  align-items: center;
+  border-bottom: black solid 2px;
+}
+.productsHead .img {
+  width: 120px;
+}
+.products .content .discount {
+  font-size: 14px;
+}
+.products .content > div > * {
+  margin: 0;
+}
+.products .content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.products .content img {
+  width: 100px;
+  height: 100px;
+}
+.products header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 10px;
+}
+.products header a {
+  text-decoration: none;
+  color: white;
+  background-color: black;
+  font-size: 15px;
+  border-radius: 12px;
+  -webkit-border-radius: 12px;
+  -moz-border-radius: 12px;
+  -ms-border-radius: 12px;
+  -o-border-radius: 12px;
+  padding: 10px 15px;
+}
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.buttons > * {
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 10px 15px;
+  text-decoration: none;
+}
+.buttons .edit {
+  background-color: black;
+}
+.buttons .deleteButton {
+  background-color: red;
+}
+.deleteDiv {
+  display: none;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -webkit-transform: translate(-50%, -50%);
+  -moz-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  -o-transform: translate(-50%, -50%);
+  background-color: black;
+}
+.deleteDiv button {
+  background-color: white;
+  border: none;
+  cursor: pointer;
+  padding: 7px 20px;
+}
+.deleteDiv form {
+  display: inline;
+}
+.deleteDiv input {
+  background-color: red;
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 7px 5px;
+}
+.products h3,
+.products h4,
+.products .description {
+  overflow-wrap: break-word;
+}

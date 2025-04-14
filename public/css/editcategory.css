@@ -1,0 +1,48 @@
+section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.editCategory form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border: none;
+    background-color: #eee;
+    padding: 20px;
+    border-radius: 15px;
+    -webkit-border-radius: 15px;
+    -moz-border-radius: 15px;
+    -ms-border-radius: 15px;
+    -o-border-radius: 15px;
+    min-width: 40vw;
+}
+.editCategory form input,
+.editCategory form select {
+    border: none;
+    padding: 10px 15px;
+    outline: none;
+}
+.editCategory form input[type="file"] {
+    display: none;
+}
+.editCategory form label[for="image"] {
+    padding: 10px 15px;
+    background-color: #ffffff;
+    text-align: center;
+    color: rgb(0, 0, 238);
+    cursor: pointer;
+}
+.editCategory form input.save {
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+.editCategory form a {
+    text-decoration: none;
+}
+.editCategory form img {
+    display: none;
+    max-width: 200px;
+    max-height: 200px;
+}

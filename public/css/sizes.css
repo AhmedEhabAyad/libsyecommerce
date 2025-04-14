@@ -1,0 +1,38 @@
+.sizes form.add {
+  margin-top: 10px;
+}
+.sizes form.add input  {
+  border: none;
+  outline: none;
+  background-color: #eee;
+  padding: 8px;
+  text-align: center;
+}
+.sizes form.add input[type="submit"] {
+  background-color: blue;
+  color: white;
+    cursor: pointer;
+}
+.content {
+  margin-top: 10px;
+}
+.box {
+  display: flex;
+  background-color: #eee;
+  max-width: 150px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  margin-bottom: 5px;
+}
+.box p {
+  margin: 0;
+  padding-right: 10px;
+}
+.box [type="submit"] {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 5px;
+  cursor: pointer;
+}

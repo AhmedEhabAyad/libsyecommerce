@@ -67,4 +67,4 @@
   </div>
   <script src=<?php echo e(asset("js/user/cart.js")); ?>></script>
 <?php $__env->stopSection(); ?>
-<?php echo $__env->make('userSite.layout', \Illuminate\Support\Arr::except(get_defined_vars(), ['__data', '__path']))->render(); ?><?php /**PATH C:\xampp\htdocs\first-project\resources\views/userSite/cart.blade.php ENDPATH**/ ?>
+<?php echo $__env->make('userSite.layout', array_diff_key(get_defined_vars(), ['__data' => 1, '__path' => 1]))->render(); ?><?php /**PATH C:\xampp\htdocs\first-project\resources\views/userSite/cart.blade.php ENDPATH**/ ?>

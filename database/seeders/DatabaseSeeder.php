@@ -13,12 +13,12 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
-        User::factory()->create([
+        User::create([
             'name' => 'admin',
             'email' => 'libsyecommerce@gmail.com',
             'phone' => '971552166975',
             'type' => 'admin',
-            "password" => Hash::make("libsy@ecommerce1")
+            "password" => Hash::make("libsy@Eccomerce1")
         ]);
     }
 }

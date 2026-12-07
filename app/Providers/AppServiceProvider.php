@@ -24,7 +24,7 @@ class AppServiceProvider extends ServiceProvider
             $setting = settings::firstOr(function () {
                 return settings::create([
                     "name" => "name-project",
-                    "description" => "description-project"
+                    "description" => "project-description"
                 ]);
             });
             view()->share("setting", $setting);

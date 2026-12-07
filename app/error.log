@@ -1,0 +1,19 @@
+
+PDOException: SQLSTATE[HY000] [2002] No such file or directory in /home/vol6_7/byethost7.com/b7_43608133/htdocs/database.php:4
+Stack trace:
+#0 /home/vol6_7/byethost7.com/b7_43608133/htdocs/database.php(4): PDO->__construct('mysql:host=loca...', 'root', Object(SensitiveParameterValue))
+#1 /home/vol6_7/byethost7.com/b7_43608133/htdocs/index.php(36): include('/home/vol6_7/by...')
+#2 {main}
+#########################
+PDOException: SQLSTATE[HY000] [2002] No such file or directory in /home/vol6_7/byethost7.com/b7_43608133/htdocs/database.php:4
+Stack trace:
+#0 /home/vol6_7/byethost7.com/b7_43608133/htdocs/database.php(4): PDO->__construct('mysql:host=loca...', 'root', Object(SensitiveParameterValue))
+#1 /home/vol6_7/byethost7.com/b7_43608133/htdocs/register.php(39): include('/home/vol6_7/by...')
+#2 {main}
+#########################
+PDOException: SQLSTATE[HY000] [2002] No such file or directory in /home/vol6_7/byethost7.com/b7_43608133/htdocs/database.php:4
+Stack trace:
+#0 /home/vol6_7/byethost7.com/b7_43608133/htdocs/database.php(4): PDO->__construct('mysql:host=loca...', 'root', Object(SensitiveParameterValue))
+#1 /home/vol6_7/byethost7.com/b7_43608133/htdocs/register.php(39): include('/home/vol6_7/by...')
+#2 {main}
+#########################
